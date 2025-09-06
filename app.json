@@ -1,0 +1,39 @@
+{
+  "name": "Email Analytics Dashboard",
+  "description": "A comprehensive analytics suite for support email datasets with ML classification and interactive dashboard",
+  "repository": "https://github.com/yourusername/email-analytics-dashboard",
+  "logo": "https://raw.githubusercontent.com/yourusername/email-analytics-dashboard/main/assets/logo.png",
+  "keywords": [
+    "email",
+    "analytics",
+    "machine-learning",
+    "dashboard",
+    "support",
+    "python",
+    "flask",
+    "data-science"
+  ],
+  "success_url": "/",
+  "buildpacks": [
+    {
+      "url": "heroku/python"
+    }
+  ],
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "basic"
+    }
+  },
+  "addons": [],
+  "env": {
+    "FLASK_ENV": {
+      "description": "Flask environment",
+      "value": "production"
+    },
+    "FLASK_DEBUG": {
+      "description": "Flask debug mode",
+      "value": "False"
+    }
+  }
+}
